@@ -769,3 +769,4 @@ La_Liga_Getafe_vs_Valencia_06_Dec_2026.txt
 Ligue_1_Marseille_vs_Nice_07_Dec_2026.txt
 Serie_A_AC_Milan_vs_Parma_07_Dec_2026.txt
 La_Liga_Atl_Madrid_vs_Betis_07_Dec_2026.txt
+Serie_A_Venezia_vs_Sassuolo_07_Dec_2026.txt
